@@ -1,0 +1,54 @@
+.base {
+  @apply relative
+    m-0
+    inline-flex
+    select-none
+    appearance-none
+    items-center
+    justify-center
+    rounded-full
+    border-none
+    bg-transparent
+    align-middle
+    text-base/none
+    font-semibold
+    no-underline
+    shadow-none
+    outline-none
+    transition-colors
+    duration-200
+    hover:cursor-pointer
+    focus-visible:ring-2
+    focus-visible:ring-offset-1
+    aria-disabled:pointer-events-none
+    aria-disabled:cursor-auto
+    aria-disabled:text-grey-dark;
+}
+
+/* Colors */
+.default {
+  @apply text-text-primary focus:ring-text-primary;
+}
+.primary {
+  @apply text-primary-main focus:ring-primary-main;
+}
+.success {
+  @apply text-success-main focus:ring-success-main;
+}
+.error {
+  @apply text-error-main focus:ring-error-main;
+}
+.inherit {
+  @apply text-inherit focus:ring-inherit;
+}
+
+/* Sizes */
+.sizeSmall {
+  @apply p-[5px];
+}
+.sizeMedium {
+  @apply p-2;
+}
+.sizeLarge {
+  @apply p-3;
+}

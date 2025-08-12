@@ -1,0 +1,3 @@
+.heading {
+  @apply my-6 text-[28px]/[33px] font-semibold text-text-primary md:hidden;
+}

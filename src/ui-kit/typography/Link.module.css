@@ -1,0 +1,15 @@
+.link {
+  @apply text-primary-main;
+}
+
+.underlineHover {
+  @apply no-underline hover:underline;
+}
+
+.underlineAlways {
+  @apply underline;
+}
+
+.underlineNone {
+  @apply no-underline;
+}

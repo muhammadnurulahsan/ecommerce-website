@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --editor-row-gap-size: 0px;
+  --editor-col-gap-size: 0px;
+
+  --editor-margin-top: 0px;
+  --editor-margin-right: 0px;
+  --editor-margin-left: 0px;
+  --editor-margin-bottom: 0px;
+
+  --editor-padding-top: 0px;
+  --editor-padding-right: 0px;
+  --editor-padding-left: 0px;
+  --editor-padding-bottom: 0px;
+}
+
+body {
+  margin: 0;
+}
+
+.toolbar {
+  @apply min-h-[56px] !important;
+}
+
+.under-toolbar {
+  @apply top-[56px];
+}
+@media screen(md) {
+  .toolbar {
+    @apply min-h-[64px];
+  }
+
+  .under-toolbar {
+    @apply top-[64px];
+  }
+}

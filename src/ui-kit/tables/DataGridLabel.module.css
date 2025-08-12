@@ -1,0 +1,16 @@
+.base {
+  @apply flex items-center gap-1 rounded p-2;
+}
+
+.success {
+  @apply bg-success-main/5 text-success-main;
+}
+.error {
+  @apply bg-error-main/5 text-error-main;
+}
+.warning {
+  @apply bg-warning-main/5 text-warning-main;
+}
+.default {
+  @apply bg-primary-main/5;
+}

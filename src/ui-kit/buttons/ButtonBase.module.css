@@ -1,0 +1,27 @@
+.base {
+  @apply relative
+    m-0
+    inline-flex
+    select-none
+    appearance-none
+    items-center
+    justify-center
+    gap-1
+    border-none
+    p-0
+    text-center
+    align-middle
+    text-base/none
+    font-semibold
+    no-underline
+    shadow-none
+    outline-none
+    transition-colors
+    duration-200
+    hover:cursor-pointer
+    focus-visible:ring-2
+    focus-visible:ring-offset-1
+    aria-disabled:pointer-events-none
+    aria-disabled:cursor-auto
+    aria-disabled:text-grey-dark;
+}

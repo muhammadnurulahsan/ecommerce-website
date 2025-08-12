@@ -1,0 +1,35 @@
+.slide {
+  @apply flex-[0_0_50%] pl-[15px];
+}
+
+.root {
+  @apply relative w-full;
+}
+
+.container {
+  @apply overflow-x-hidden;
+}
+
+@media screen(sm) {
+  .slide {
+    @apply flex-[0_0_33.33%];
+  }
+}
+
+@media screen(md) {
+  .slide {
+    @apply pl-5;
+  }
+}
+
+@media screen(lg) {
+  .slide {
+    @apply flex-[0_0_25%];
+  }
+}
+
+@media screen(xl) {
+  .slide {
+    @apply flex-[0_0_20%];
+  }
+}

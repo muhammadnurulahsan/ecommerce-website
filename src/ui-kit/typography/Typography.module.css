@@ -1,0 +1,11 @@
+.typography {
+  @apply m-0 font-sans text-base font-normal leading-none;
+}
+
+.inherit {
+  font: inherit;
+}
+
+.noWrap {
+  @apply truncate;
+}

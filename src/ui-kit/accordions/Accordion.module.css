@@ -1,0 +1,34 @@
+.item {
+  @apply border-b border-solid border-grey-main;
+}
+
+.summaryHeader {
+  @apply m-0 flex;
+}
+.summaryHeaderSticky {
+  @apply sticky top-0 z-10 bg-white;
+}
+
+.summaryTrigger {
+  @apply flex min-h-[44px] flex-1 cursor-pointer items-center gap-2 bg-transparent
+            p-0 text-left text-sm/none font-medium text-text-primary transition-all;
+}
+.summaryExpandWrapper {
+  @apply flex items-center transition-transform duration-300;
+}
+.summaryTriggerLeftPos {
+  @apply justify-start;
+}
+.summaryTriggerRightPos {
+  @apply justify-between;
+}
+.summaryTriggerBottomToUpRotation {
+  @apply [&[data-state=open]_.summaryExpandWrapper]:rotate-180;
+}
+.summaryTriggerRighToBottomRotation {
+  @apply [&[data-state=closed]_.summaryExpandWrapper]:-rotate-90;
+}
+
+.details {
+  @apply overflow-hidden text-sm transition-all data-[state=closed]:animate-accordion-up data-[state=open]:animate-accordion-down;
+}

@@ -1,0 +1,107 @@
+.base {
+  @apply relative
+    m-0
+    inline-flex
+    min-h-[40px]
+    select-none
+    appearance-none
+    items-center
+    justify-center
+    gap-2
+    rounded
+    border-none
+    px-4
+    text-center
+    align-middle
+    text-base/none
+    font-semibold
+    no-underline
+    shadow-none
+    outline-none
+    transition-colors
+    duration-200
+    hover:cursor-pointer
+    focus-visible:ring-2
+    focus-visible:ring-offset-1
+    aria-disabled:pointer-events-none
+    aria-disabled:cursor-auto
+    aria-disabled:text-grey-dark;
+}
+
+/* Variants */
+.contained {
+  @apply text-white aria-disabled:bg-grey-main;
+}
+.outlined {
+  @apply border-2 border-solid bg-transparent aria-disabled:border-grey-main;
+}
+.text {
+  @apply bg-transparent;
+}
+
+/* Colors */
+.primary {
+  @apply focus:ring-primary-main;
+}
+.success {
+  @apply focus:ring-success-main;
+}
+.error {
+  @apply focus:ring-error-main;
+}
+.inherit {
+  @apply focus:ring-inherit;
+}
+
+/* Sizes */
+.sizeMedium {
+  @apply py-[11px];
+}
+.sizeLarge {
+  @apply py-[15px];
+}
+
+/* Other */
+.fullWidth {
+  @apply w-full;
+}
+.upperCase {
+  @apply uppercase;
+}
+
+/* Compounds */
+.containedPrimary {
+  @apply bg-primary-main hover:bg-primary-dark;
+}
+.containedError {
+  @apply bg-error-main hover:bg-error-dark;
+}
+.containedSuccess {
+  @apply bg-success-main hover:bg-success-dark;
+}
+
+.outlinedPrimary {
+  @apply border-primary-main text-primary-main
+        hover:border-primary-dark
+        hover:text-primary-dark;
+}
+.outlinedError {
+  @apply border-error-main text-error-main
+        hover:border-error-dark
+        hover:text-error-dark;
+}
+.outlinedSuccess {
+  @apply border-success-main text-success-main
+        hover:border-success-dark
+        hover:text-success-dark;
+}
+
+.textPrimary {
+  @apply text-primary-main hover:text-primary-dark;
+}
+.textError {
+  @apply text-error-main hover:text-error-dark;
+}
+.textSuccess {
+  @apply text-success-main hover:text-success-dark;
+}

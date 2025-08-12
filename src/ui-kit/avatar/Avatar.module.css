@@ -1,0 +1,17 @@
+.base {
+  @apply relative block h-10 w-10 overflow-hidden;
+}
+
+.square {
+  @apply rounded-none;
+}
+.circle {
+  @apply rounded-full;
+}
+.round {
+  @apply rounded;
+}
+
+.showFallback {
+  @apply flex items-center justify-center bg-grey-main text-text-secondary;
+}

@@ -1,0 +1,33 @@
+.base {
+  @apply m-0 border-0 border-solid border-grey-main p-0;
+}
+
+.light {
+  @apply border-grey-light;
+}
+
+/* orientation */
+.vertical {
+  @apply h-full border-r;
+}
+.horizontal {
+  @apply border-b;
+}
+
+/* variant */
+.verticalFull {
+  @apply my-0;
+}
+.horizontalFull {
+  @apply mx-0;
+}
+.verticalMiddle {
+  @apply my-4;
+}
+.horizontalMiddle {
+  @apply mx-4;
+}
+
+.flexItem {
+  @apply h-auto self-stretch;
+}

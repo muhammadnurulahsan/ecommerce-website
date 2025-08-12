@@ -1,0 +1,3 @@
+.base {
+  @apply flex items-center gap-2 bg-grey-light p-2;
+}
